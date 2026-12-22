@@ -1,13 +1,13 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/all-services-mobile.svg">
-  <img src="assets/all-services.svg" width="100%" alt="Hello, I'm Rahul. Tell me the work. I will make it. Ten sample cards hang on a string: Excel and reports, bill checking, plans and 3D homes, websites, wedding invites, resume and LinkedIn, research data, typing and drafts, slides and lessons, logos and posters.">
+  <img src="assets/all-services.svg" width="100%" alt="Hello, I'm Rahul. Tell me the work. I will make it. Twelve sample cards hang on a string: Excel and reports, WhatsApp and automation, bill checking, plans and 3D homes, websites, wedding invites, resume and LinkedIn, research data, typing and drafts, slides and lessons, logos and posters, shops and QR menus.">
 </picture>
 
 **English** · [हिंदी](https://github.com/rahulgxc-bot/rahulgxc-bot/blob/main/README.hi.md) · [Hinglish](https://github.com/rahulgxc-bot/rahulgxc-bot/blob/main/README.hinglish.md)
 
-# Excel, design and document work, made for you
+# Excel, automation, design and document work, made for you
 
-I'm Rahul, a data analyst and maker in India. I help small businesses, accountants, architects, advocates, students and families turn rough material into finished work: a clean Excel file, a 3D home, a website, a wedding invite, a resume.
+I'm Rahul, a data analyst and maker in India. I help small businesses, accountants, architects, advocates, students and families turn rough material into finished work: a clean Excel file, a WhatsApp booking sheet, a 3D home, a website, a wedding invite, a resume.
 
 Write to me in any language.
 
@@ -18,47 +18,76 @@ Write to me in any language.
 ### Excel and reports
 - Dashboards from raw or messy files
 - Stock and sales registers with low stock alerts
-- Online orders matched with payouts
+- Online seller sheets: which product sells, which comes back, and payouts matched with orders
 - MIS reports for hospitals, clinics and small businesses
 - Side by side comparison of supplier quotations
+- Ready sheets with drop-downs, so staff fill them the right way
+- Excel and AI training on your own sheet
+
+### WhatsApp and automation
+- WhatsApp booking: customers pick a slot, you see it in one sheet
+- WhatsApp orders turned into a clean order list or a draft bill for you to approve
+- Enquiries collected in one list, with a reply drafted for you to check
+- Payment, appointment and renewal reminders, only for customers who agreed to get them
+- Daily or weekly reports prepared from your sheet
+- PDF bills and forms read into Excel, without retyping
+- I build one small working sample first, on made-up data. It runs on your own accounts, and you can switch it off.
 
 ### Bills, typing and documents
 - PDF and scanned bills turned into clean Excel sheets
+- Bill entries checked for spelling slips and repeated numbers before they go into Tally
 - Typing in Hindi and English, including handwritten pages and voice notes
 - Hindi and English versions side by side
 
 ### For advocates
-- Typed drafts, date lists, case diaries and one searchable PDF from many papers
+- A voice note turned into a typed draft
+- Date lists, case diaries, and a table of the judgments you send
+- One searchable PDF, with page numbers and an index, from many papers
 - You check and finalise every draft. This is not legal advice.
 
 ### For architects and home owners
 - Floor plans, sections, front elevations, electrical layouts, door and window lists, quantity sheets
-- A 3D home you can walk through, made from your plan, with a live cost estimate
+- Inside and outside 3D views, and a home you can walk through, made from your plan
+- A live cost estimate that changes when a wall moves
 - Concept plans for a kothi, duplex or flat
+- Property videos and AutoCAD shortcuts made to order (sample first)
 - An architect or engineer must approve anything that will be built.
 
-### Weddings and family events
-- Wedding invitation pages, in one language or several
-- Birthday, anniversary and event invites
+### Weddings and family
+- Wedding invitation pages with map and RSVP, in one language or several
+- Birthday, anniversary, housewarming and festival invites and posters
+- A family recipe book from handwritten recipes
+- Old photo repair and city map posters (sample first)
 
-### Websites and local shops
+### Websites
 - Small business websites that work well on phones
+- Interactive pages, where a customer can build a gift box or a thali and send the order
 - A check of your Instagram page and Google listing, with a clear list of fixes
 
+### Shops, cafes and clinics
+- QR menus and product catalogues in Hindi and English (sample first)
+- Product photos, promo reels and video subtitles (sample first)
+- Repeat visit and birthday messages for cafes, reminders for gyms (sample first)
+- Waiting time reports for clinics, from your own token or appointment sheet
+- Privacy notice drafts and reel topics for doctors. A legal adviser or the doctor approves them.
+
 ### Slides, lessons and stories
-- Presentations where the audience can click and explore
-- Interactive lessons for teachers and students
-- Short story and explainer pages
+- Editable slides in one clear style, and presentations where the audience can click and explore
+- Interactive 3D lessons for teachers and students
+- Story pages, including one where your child is the hero
 
 ### Logos and posts
 - Logo ideas, posters, and carousels for Instagram
 
 ### Research and study data
-- Data cleaning, analysis, charts and tables for theses and MBA projects
+- Survey data cleaned, with every change noted
+- Analysis, charts and tables for theses, papers and MBA projects
 - You write the thesis. I help with the data.
 
 ### Jobs and careers
-- Resumes, LinkedIn profiles, job shortlists, and a check of your resume against a job
+- Resume and LinkedIn makeover, using only your true facts
+- Job shortlists with links and last dates
+- A check of your resume against a job, and an interview practice kit
 
 
 <picture>
@@ -66,7 +95,7 @@ Write to me in any language.
   <img src="assets/sample-work.svg" width="100%" alt="Four samples with made-up data. A stock register stamps toner as order now. Orders matched with payouts circle one payment that is ₹70 short. A clinic chart shows Friday as the busiest day. A floor plan rises into a 3D home.">
 </picture>
 
-**New ideas, sample first.** WhatsApp booking, QR menus and catalogues, property videos, product photos, old photo repair and map posters. For these I make one small sample for you before you decide.
+**What "sample first" means.** For these jobs I make one small sample for you before you decide, so you see the real result and not a promise.
 
 ## BillSaaf, my GST bill checker
 

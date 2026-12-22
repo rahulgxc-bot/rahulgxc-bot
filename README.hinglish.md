@@ -16,49 +16,78 @@ Aap kisi bhi language mein likh sakte hain.
 ## Services
 
 ### Excel aur reports
-- Messy files se saaf dashboard
-- Stock aur sales register, low stock alert ke saath
-- Online orders aur payouts ka match
-- Hospital, clinic aur chhote business ke MIS reports
-- Supplier quotations ka side by side comparison
+- Bikhri files se saaf dashboard
+- Stock aur sales register, saamaan kam hone par alert ke saath
+- Online seller sheet: kya bikta hai, kya wapas aata hai, aur orders se payment ka milaan
+- Hospital, clinic aur chhote business ki MIS report
+- Supplier quotations ki aamne-saamne tulna
+- Drop-down wali ready sheets, taaki staff sahi bhare
+- Aapki apni sheet par Excel aur AI training
+
+### WhatsApp aur automation
+- WhatsApp booking: customer time chunta hai, aapko ek sheet mein dikhta hai
+- WhatsApp orders se saaf list ya bill ka draft, approval aapka
+- Saari enquiries ek list mein, reply ka draft ready, check karke aap bhejein
+- Payment, appointment aur renewal reminders, sirf un customers ko jo iske liye haan kahein
+- Aapki sheet se roz ya hafte ki report
+- PDF bills aur forms seedhe Excel mein, dobara type kiye bina
+- Pehle made-up data par ek chhota chalta hua sample banata hoon. Yeh aapke apne accounts par chalta hai aur aap ise band kar sakte hain.
 
 ### Bills, typing aur documents
 - PDF aur scan bills se saaf Excel sheet
-- Hindi aur English typing, haath se likhe pages aur voice notes se bhi
-- Hindi aur English version side by side
+- Tally mein daalne se pehle bill entry mein spelling aur repeat number ki check
+- Hindi aur English typing, haath se likhe pages aur voice notes bhi
+- Hindi aur English versions aamne-saamne
 
 ### Advocates ke liye
-- Typed draft, date list, case diary, aur bahut saare papers se ek searchable PDF
-- Har draft aap khud check karke final karte hain. Yeh legal advice nahi hai.
+- Voice note se typed draft
+- Date list, case diary, aur aapke bheje judgments ki table
+- Bahut saare papers ki ek PDF, page number, index aur search ke saath
+- Har draft aap check karke final karte hain. Yeh legal advice nahi hai.
 
 ### Architects aur ghar banane walon ke liye
 - Floor plan, section, front elevation, electrical layout, door-window list, quantity sheet
-- Aapke plan se 3D ghar jisme aap ghoom sakein, live cost estimate ke saath
+- Andar aur bahar ka 3D view, aur aapke plan se bana ghar jismein aap ghoom sakein
+- Deewar khiskate hi badalne wala live cost estimate
 - Kothi, duplex ya flat ke concept plans
-- Kuch bhi banane se pehle architect ya engineer ka approval zaroori hai.
+- Property video aur AutoCAD shortcuts (pehle sample)
+- Jo banna hai, use architect ya engineer ka approval zaroori hai.
 
-### Shaadi aur family events
-- Wedding invitation pages, ek ya kai languages mein
-- Birthday, anniversary aur event invites
+### Shaadi aur family
+- Shaadi ka invitation page, map aur RSVP ke saath, ek ya kai languages mein
+- Birthday, anniversary, housewarming aur festival ke invites aur posters
+- Haath se likhi recipes se family recipe book
+- Purani photo repair aur city map poster (pehle sample)
 
-### Websites aur local shops
-- Chhote business ki website jo phone par bhi achhi chale
-- Aapke Instagram page aur Google listing ka check, sudhaar ki saaf list ke saath
+### Websites
+- Chhote business ki website jo phone par achhi chale
+- Aise pages jahan customer khud gift box ya thali chunkar order bheje
+- Instagram page aur Google listing ki check, sudhaar ki saaf list ke saath
+
+### Dukaan, cafe aur clinic
+- QR menu aur product catalogue, Hindi aur English mein (pehle sample)
+- Product photos, promo reels aur video subtitles (pehle sample)
+- Cafe ke liye repeat visit aur birthday messages, gym ke liye reminders (pehle sample)
+- Clinic mein waiting time ki report, aapki apni token ya appointment sheet se
+- Privacy notice ka draft aur doctors ke liye reel topics. Approval legal adviser ya doctor dete hain.
 
 ### Slides, lessons aur stories
-- Presentations jisme dekhne wale khud click karke samjhein
-- Teachers aur students ke liye interactive lessons
-- Chhoti story aur explainer pages
+- Ek saaf style mein editable slides, aur presentation jismein log khud click karke dekhein
+- Teachers aur students ke liye 3D mein chalne wale lessons
+- Story pages, jinmein hero aapka bachcha bhi ho sakta hai
 
 ### Logos aur posts
 - Logo ideas, posters aur Instagram carousels
 
 ### Research aur study data
-- Thesis aur MBA project ke liye data cleaning, analysis, charts aur tables
-- Thesis aap likhte hain, data mein madad main karta hoon.
+- Survey data ki safai, har badlaav likhkar
+- Thesis, paper aur MBA project ke liye analysis, charts aur tables
+- Thesis aap likhte hain, main data mein madad karta hoon.
 
 ### Jobs aur career
-- Resume, LinkedIn profile, job shortlist, aur job ke hisaab se resume ka check
+- Resume aur LinkedIn makeover, sirf aapki sachchi jaankari se
+- Job shortlist, link aur last date ke saath
+- Job se resume ka match, aur interview practice kit
 
 
 <picture>
@@ -66,7 +95,7 @@ Aap kisi bhi language mein likh sakte hain.
   <img src="assets/sample-work.svg" width="100%" alt="Made-up data wale chaar samples: stock register mein toner par order now ki stamp, orders mein ₹70 short, clinic mein Friday sabse busy, aur floor plan se uthta 3D ghar.">
 </picture>
 
-**Naye ideas, pehle sample.** WhatsApp booking, QR menu aur catalogue, property video, product photos, purani photo repair aur map poster. Inke liye main pehle ek chhota sample banata hoon, phir aap decide karein.
+**"Pehle sample" ka matlab.** In kaamon mein main pehle ek chhota sample banata hoon, phir aap decide karein. Vaada nahi, asli result dekhiye.
 
 ## BillSaaf GST bill checker
 
