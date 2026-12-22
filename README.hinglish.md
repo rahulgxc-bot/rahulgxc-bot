@@ -126,6 +126,10 @@ Yeh sahi hai. ₹8,000 + ₹400 = ₹8,400. Doosra dekhiye.
 
 Yeh fictional data wali working files hain. Blue text ki jagah apna likhiye, result apne aap badlega. Headings English aur Hindi dono mein hain.
 
+- **[GSTR-2B match](https://github.com/rahulgxc-bot/rahulgxc-bot/raw/main/samples/gstr-2b-match.xlsx)** dono taraf ke missing bills aur alag GST amounts dhoondhti hai
+- **[Udhaar aur pending payments](https://github.com/rahulgxc-bot/rahulgxc-bot/raw/main/samples/udhaar-pending-payments.xlsx)** batati hai kisse kitna lena hai aur kitna late hai
+- **[Income aur kharcha](https://github.com/rahulgxc-bot/rahulgxc-bot/raw/main/samples/income-expense-dashboard.xlsx)** barah mahine ek page par, chart ke saath
+- **[Quotation comparison](https://github.com/rahulgxc-bot/rahulgxc-bot/raw/main/samples/quotation-comparison.xlsx)** teen suppliers, GST aur transport ke saath
 - **[GST bill check](https://github.com/rahulgxc-bot/rahulgxc-bot/raw/main/samples/gst-invoice-check.xlsx)** galat total aur repeat bills pakadti hai
 - **[Stock register](https://github.com/rahulgxc-bot/rahulgxc-bot/raw/main/samples/stock-register.xlsx)** batata hai kya bacha hai aur kya order karna hai
 - **[Orders aur payouts](https://github.com/rahulgxc-bot/rahulgxc-bot/raw/main/samples/orders-vs-payouts.xlsx)** short, missing aur extra payments dikhati hai

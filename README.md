@@ -126,6 +126,10 @@ This one is correct. ₹8,000 + ₹400 = ₹8,400. Try another.
 
 These are working files with fictional data. Type over the blue text and the results update. Headings are in English and Hindi.
 
+- **[GSTR-2B match](https://github.com/rahulgxc-bot/rahulgxc-bot/raw/main/samples/gstr-2b-match.xlsx)** finds bills missing on either side and GST amounts that differ
+- **[Pending payments](https://github.com/rahulgxc-bot/rahulgxc-bot/raw/main/samples/udhaar-pending-payments.xlsx)** shows who owes you, how much, and how late
+- **[Income and expense](https://github.com/rahulgxc-bot/rahulgxc-bot/raw/main/samples/income-expense-dashboard.xlsx)** shows twelve months on one page, with a chart
+- **[Quotation comparison](https://github.com/rahulgxc-bot/rahulgxc-bot/raw/main/samples/quotation-comparison.xlsx)** compares three suppliers with GST and transport
 - **[GST bill check](https://github.com/rahulgxc-bot/rahulgxc-bot/raw/main/samples/gst-invoice-check.xlsx)** finds wrong totals and repeated bills
 - **[Stock register](https://github.com/rahulgxc-bot/rahulgxc-bot/raw/main/samples/stock-register.xlsx)** shows what is left and what to order
 - **[Orders and payouts](https://github.com/rahulgxc-bot/rahulgxc-bot/raw/main/samples/orders-vs-payouts.xlsx)** lists short, missing and extra payments

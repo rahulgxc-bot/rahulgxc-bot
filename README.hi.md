@@ -126,6 +126,10 @@
 
 ये काल्पनिक आँकड़ों वाली चालू फाइलें हैं। नीले अक्षरों की जगह अपना लिखिए, नतीजा अपने आप बदलेगा। शीर्षक अंग्रेज़ी और हिंदी दोनों में हैं।
 
+- **[GSTR-2B मिलान](https://github.com/rahulgxc-bot/rahulgxc-bot/raw/main/samples/gstr-2b-match.xlsx)** दोनों तरफ के छूटे बिल और अलग GST रकम ढूँढती है
+- **[उधार और बकाया](https://github.com/rahulgxc-bot/rahulgxc-bot/raw/main/samples/udhaar-pending-payments.xlsx)** दिखाती है कि किससे कितना लेना है और कितने दिन लेट है
+- **[आमदनी और खर्च](https://github.com/rahulgxc-bot/rahulgxc-bot/raw/main/samples/income-expense-dashboard.xlsx)** बारह महीने एक पेज पर, चार्ट के साथ
+- **[कोटेशन की तुलना](https://github.com/rahulgxc-bot/rahulgxc-bot/raw/main/samples/quotation-comparison.xlsx)** तीन सप्लायर, GST और भाड़े के साथ
 - **[GST बिल की जाँच](https://github.com/rahulgxc-bot/rahulgxc-bot/raw/main/samples/gst-invoice-check.xlsx)** गलत कुल और दोहरे बिल पकड़ती है
 - **[स्टॉक रजिस्टर](https://github.com/rahulgxc-bot/rahulgxc-bot/raw/main/samples/stock-register.xlsx)** बताता है कि क्या बचा है और क्या मँगाना है
 - **[ऑर्डर और भुगतान](https://github.com/rahulgxc-bot/rahulgxc-bot/raw/main/samples/orders-vs-payouts.xlsx)** कम, बाकी और ज़्यादा मिले पैसे दिखाती है
