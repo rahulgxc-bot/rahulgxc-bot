@@ -1,0 +1,49 @@
+name: "Ask for other work / दूसरा काम"
+description: "Excel, data, documents, drawings, websites, resumes. Excel, डेटा, दस्तावेज़, नक्शे, वेबसाइट, रिज़्यूमे।"
+title: "Project request"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This form creates a public GitHub issue that anyone can read. यह फॉर्म सबको दिखता है।**
+        Please do not add real invoices, GSTINs, bank details, client or patient names, phone numbers or email addresses.
+        असली बिल, GSTIN, बैंक की जानकारी, नाम, फोन नंबर या ईमेल न डालें।
+
+        Write in any language. किसी भी भाषा में लिखें।
+  - type: dropdown
+    id: service
+    attributes:
+      label: "What do you need? / क्या काम है?"
+      options:
+        - "Excel, dashboard or MIS report / Excel या रिपोर्ट"
+        - "PDF or scan to Excel / PDF या स्कैन से Excel"
+        - "Hindi or English typing / टाइपिंग"
+        - "Research or thesis data / रिसर्च डेटा"
+        - "Floor plan or 3D view / नक्शा या 3D"
+        - "Website, slides or invitation / वेबसाइट, स्लाइड या निमंत्रण"
+        - "Resume or LinkedIn / रिज़्यूमे या LinkedIn"
+        - "Something else / कुछ और"
+    validations:
+      required: true
+  - type: textarea
+    id: work
+    attributes:
+      label: "Describe the work / काम बताएँ"
+      description: "What do you have now, and what should the final result look like? अभी क्या है और अंत में क्या चाहिए?"
+    validations:
+      required: true
+  - type: dropdown
+    id: when
+    attributes:
+      label: "When do you need it? / कब तक चाहिए?"
+      options:
+        - "This week / इसी हफ्ते"
+        - "This month / इसी महीने"
+        - "No fixed date / कोई तय तारीख नहीं"
+  - type: checkboxes
+    id: public
+    attributes:
+      label: "Before you submit / भेजने से पहले"
+      options:
+        - label: "I understand this is public and I have not added real invoices or contact details. मैं समझता/समझती हूँ कि यह सबको दिखेगा और मैंने असली जानकारी नहीं डाली है।"
+          required: true
