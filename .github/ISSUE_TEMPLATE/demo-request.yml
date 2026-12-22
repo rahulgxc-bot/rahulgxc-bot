@@ -1,0 +1,56 @@
+name: "Request a BillSaaf demo / डेमो माँगें"
+description: "Invoice checking with sample invoices only. सिर्फ नमूना बिलों पर डेमो।"
+title: "Demo request"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This form creates a public GitHub issue that anyone can read. यह फॉर्म सबको दिखता है।**
+        Please do not add real invoices, GSTINs, bank details, client or patient names, phone numbers or email addresses.
+        असली बिल, GSTIN, बैंक की जानकारी, नाम, फोन नंबर या ईमेल न डालें।
+
+        Write in any language. किसी भी भाषा में लिखें।
+  - type: dropdown
+    id: role
+    attributes:
+      label: "Who are you? / आप कौन हैं?"
+      options:
+        - "CA firm / CA फर्म"
+        - "Accountant or bookkeeper / अकाउंटेंट"
+        - "Small or medium business / छोटा कारोबार"
+        - "Finance team / फाइनेंस टीम"
+        - "Something else / कुछ और"
+    validations:
+      required: true
+  - type: dropdown
+    id: input
+    attributes:
+      label: "How do your invoices arrive? / बिल कैसे आते हैं?"
+      options:
+        - "Mostly PDFs / ज़्यादातर PDF"
+        - "Mostly scans or photos / ज़्यादातर स्कैन या फोटो"
+        - "Both / दोनों"
+    validations:
+      required: true
+  - type: dropdown
+    id: volume
+    attributes:
+      label: "Invoices per month / महीने के बिल"
+      options:
+        - "Under 100"
+        - "100 to 500"
+        - "500 to 2,000"
+        - "More than 2,000"
+        - "Not sure / पता नहीं"
+  - type: textarea
+    id: need
+    attributes:
+      label: "What do you want to check or see in Excel? / Excel में क्या देखना है?"
+      description: "Use made-up numbers in any example. उदाहरण में काल्पनिक आँकड़े लिखें।"
+  - type: checkboxes
+    id: public
+    attributes:
+      label: "Before you submit / भेजने से पहले"
+      options:
+        - label: "I understand this is public and I have not added real invoices or contact details. मैं समझता/समझती हूँ कि यह सबको दिखेगा और मैंने असली जानकारी नहीं डाली है।"
+          required: true
