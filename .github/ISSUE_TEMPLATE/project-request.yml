@@ -1,5 +1,5 @@
-name: "Ask for other work / दूसरा काम"
-description: "Excel, data, documents, drawings, websites, resumes. Excel, डेटा, दस्तावेज़, नक्शे, वेबसाइट, रिज़्यूमे।"
+name: "Ask for work / काम के लिए लिखें"
+description: "Excel, documents, plans, 3D homes, websites, weddings, slides, logos, resumes. सारी सेवाएँ।"
 title: "Project request"
 body:
   - type: markdown
@@ -15,12 +15,16 @@ body:
     attributes:
       label: "What do you need? / क्या काम है?"
       options:
-        - "Excel, dashboard or MIS report / Excel या रिपोर्ट"
+        - "Excel, dashboard or report / Excel या रिपोर्ट"
         - "PDF or scan to Excel / PDF या स्कैन से Excel"
-        - "Hindi or English typing / टाइपिंग"
+        - "Typing in Hindi or English / टाइपिंग"
+        - "Drafts for advocates / वकीलों के लिए मसौदा"
+        - "Floor plan or 3D home / नक्शा या 3D घर"
+        - "Website or shop page / वेबसाइट"
+        - "Wedding or event invite / शादी या कार्यक्रम का निमंत्रण"
+        - "Slides or lessons / स्लाइड या पाठ"
+        - "Logo, poster or posts / लोगो, पोस्टर या पोस्ट"
         - "Research or thesis data / रिसर्च डेटा"
-        - "Floor plan or 3D view / नक्शा या 3D"
-        - "Website, slides or invitation / वेबसाइट, स्लाइड या निमंत्रण"
         - "Resume or LinkedIn / रिज़्यूमे या LinkedIn"
         - "Something else / कुछ और"
     validations:
