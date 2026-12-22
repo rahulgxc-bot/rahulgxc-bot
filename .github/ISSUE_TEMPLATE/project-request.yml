@@ -1,5 +1,5 @@
 name: "Ask for work / काम के लिए लिखें"
-description: "Excel, documents, plans, 3D homes, websites, weddings, slides, logos, resumes. सारी सेवाएँ।"
+description: "Excel, WhatsApp, automation, documents, plans, 3D homes, websites, weddings, slides, logos, resumes. सारी सेवाएँ।"
 title: "Project request"
 body:
   - type: markdown
@@ -16,12 +16,14 @@ body:
       label: "What do you need? / क्या काम है?"
       options:
         - "Excel, dashboard or report / Excel या रिपोर्ट"
+        - "WhatsApp or automation / WhatsApp या ऑटोमेशन"
         - "PDF or scan to Excel / PDF या स्कैन से Excel"
         - "Typing in Hindi or English / टाइपिंग"
         - "Drafts for advocates / वकीलों के लिए मसौदा"
         - "Floor plan or 3D home / नक्शा या 3D घर"
         - "Website or shop page / वेबसाइट"
         - "Wedding or event invite / शादी या कार्यक्रम का निमंत्रण"
+        - "Shop, cafe or clinic / दुकान, कैफे या क्लिनिक"
         - "Slides or lessons / स्लाइड या पाठ"
         - "Logo, poster or posts / लोगो, पोस्टर या पोस्ट"
         - "Research or thesis data / रिसर्च डेटा"
