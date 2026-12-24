@@ -151,6 +151,30 @@ This one is correct. ₹8,000 + ₹400 = ₹8,400. Try another.
 
 **Tested so far:** on 42 synthetic bills, the totals on screen, in Excel and in the PDF matched to the paisa. It has not been measured on real client documents yet, so this is not an accuracy claim. BillSaaf does not create invoices or certify GST compliance.
 
+## Three recent samples
+
+My own samples, made with fictional data. They are not client projects.
+
+### PDF and scanned bills to one Excel sheet
+
+12 test bills, 4 of them scans, read into one sheet. Unclear, missing or repeated entries are marked for review, not guessed. Here 7 of the 12 are marked.
+
+<img src="assets/work-pdf-to-excel.png" width="100%" alt="PDF and scanned bills to one Excel sheet. 12 test bills, 4 of them scans, read into one sheet. Unclear, missing or repeated entries are marked for review, not guessed. Here 7 of the 12 are marked.">
+
+### Stock register with live balance
+
+Staff choose the item and In or Out from a list. The balance updates and low stock is flagged. No macros.
+
+<img src="assets/work-stock-register.png" width="100%" alt="Stock register with live balance. Staff choose the item and In or Out from a list. The balance updates and low stock is flagged. No macros.">
+
+### Retail sales dashboard
+
+1,500 test bills compared by store, product and salesperson, with sales, profit and margin. Two stores can be compared side by side.
+
+<img src="assets/work-retail-dashboard.png" width="100%" alt="Retail sales dashboard. 1,500 test bills compared by store, product and salesperson, with sales, profit and margin. Two stores can be compared side by side.">
+
+Want one like these for your data? **[Ask for work](https://github.com/rahulgxc-bot/rahulgxc-bot/issues/new?template=project-request.yml)**
+
 ## Excel files you can open now
 
 These are working files with fictional data. Type over the blue text and the results update. Headings are in English and Hindi.
