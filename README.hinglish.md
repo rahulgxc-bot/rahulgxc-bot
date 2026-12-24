@@ -151,6 +151,30 @@ Yeh sahi hai. ₹8,000 + ₹400 = ₹8,400. Doosra dekhiye.
 
 **Ab tak ka test:** 42 synthetic bills par screen, Excel aur PDF ke totals paise tak match hue. Asli client documents par abhi test nahi hua, isliye ise accuracy ka daava mat maaniye. BillSaaf bill nahi banata aur GST compliance certify nahi karta.
 
+## Teen naye sample
+
+Ye mere apne banaye sample hain, kalpanik data par. Ye client ke project nahi hain.
+
+### PDF aur scan bill se ek Excel sheet
+
+12 test bill, jinmein 4 scan hain, ek sheet mein. Jo saaf nahi, missing hai ya dobara aaya hai, us par review ka nishaan lagta hai, andaza nahi lagaya jata. Yahan 12 mein se 7 par nishaan hai.
+
+<img src="assets/work-pdf-to-excel.png" width="100%" alt="PDF aur scan bill se ek Excel sheet. 12 test bill, jinmein 4 scan hain, ek sheet mein. Jo saaf nahi, missing hai ya dobara aaya hai, us par review ka nishaan lagta hai, andaza nahi lagaya jata. Yahan 12 mein se 7 par nishaan hai.">
+
+### Stock register, balance apne aap
+
+Staff list se item aur In ya Out chunta hai. Balance khud badalta hai aur kam stock dikh jata hai. Koi macro nahi.
+
+<img src="assets/work-stock-register.png" width="100%" alt="Stock register, balance apne aap. Staff list se item aur In ya Out chunta hai. Balance khud badalta hai aur kam stock dikh jata hai. Koi macro nahi.">
+
+### Dukaan ki sales ka dashboard
+
+1,500 test bill ka store, product aur salesperson ke hisaab se comparison, sales, profit aur margin ke saath. Do store aamne saamne bhi dekh sakte hain.
+
+<img src="assets/work-retail-dashboard.png" width="100%" alt="Dukaan ki sales ka dashboard. 1,500 test bill ka store, product aur salesperson ke hisaab se comparison, sales, profit aur margin ke saath. Do store aamne saamne bhi dekh sakte hain.">
+
+Apne data ke liye aisa chahiye? **[Kaam batayein](https://github.com/rahulgxc-bot/rahulgxc-bot/issues/new?template=project-request.yml)**
+
 ## Excel files, abhi khol kar dekhein
 
 Yeh fictional data wali working files hain. Blue text ki jagah apna likhiye, result apne aap badlega. Headings English aur Hindi dono mein hain.
