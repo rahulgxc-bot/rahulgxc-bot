@@ -11,7 +11,39 @@ Main Rahul hoon, India mein data analyst. Chhote business, accountants, architec
 
 Aap kisi bhi language mein likh sakte hain.
 
-**[Kaam ke liye likhein](https://github.com/rahulgxc-bot/rahulgxc-bot/issues/new?template=project-request.yml)** · [Saari services](#services) · [BillSaaf bill checker](#billsaaf-gst-bill-checker) · [Excel files khol kar dekhein](#excel-files-abhi-khol-kar-dekhein)
+**[Kaam ke liye likhein](https://github.com/rahulgxc-bot/rahulgxc-bot/issues/new?template=project-request.yml)** · **[Live samples kholein](https://rahulgxc-bot.github.io/rahulgxc-bot/)** · [Saari services](#services) · [BillSaaf bill checker](#billsaaf-gst-bill-checker) · [Excel files khol kar dekhein](#excel-files-abhi-khol-kar-dekhein)
+
+## Mera kaam khud chala kar dekhein
+
+Sales dashboard, stock register aur GST bill ki check, seedhe aapke browser mein. Filter badaliye, entry daaliye ya galat bill likh kar dekhiye. Saara data kalpanik hai. Page English mein hai.
+
+<a href="https://rahulgxc-bot.github.io/rahulgxc-bot/"><img src="assets/live-demo.png" width="100%" alt="Live sales dashboard ki tasveer, filters, totals aur charts ke saath"></a>
+
+**[Live samples kholein](https://rahulgxc-bot.github.io/rahulgxc-bot/)**
+
+## Teen naye sample
+
+Ye mere apne banaye sample hain, kalpanik data par. Ye client ke project nahi hain.
+
+### PDF aur scan bill se ek Excel sheet
+
+12 test bill, jinmein 4 scan hain, ek sheet mein. Jo saaf nahi, missing hai ya dobara aaya hai, us par review ka nishaan lagta hai, andaza nahi lagaya jata. Yahan 12 mein se 7 par nishaan hai.
+
+<img src="assets/work-pdf-to-excel.png" width="100%" alt="PDF aur scan bill se ek Excel sheet. 12 test bill, jinmein 4 scan hain, ek sheet mein. Jo saaf nahi, missing hai ya dobara aaya hai, us par review ka nishaan lagta hai, andaza nahi lagaya jata. Yahan 12 mein se 7 par nishaan hai.">
+
+### Stock register, balance apne aap
+
+Staff list se item aur In ya Out chunta hai. Balance khud badalta hai aur kam stock dikh jata hai. Koi macro nahi.
+
+<img src="assets/work-stock-register.png" width="100%" alt="Stock register, balance apne aap. Staff list se item aur In ya Out chunta hai. Balance khud badalta hai aur kam stock dikh jata hai. Koi macro nahi.">
+
+### Dukaan ki sales ka dashboard
+
+1,500 test bill ka store, product aur salesperson ke hisaab se comparison, sales, profit aur margin ke saath. Do store aamne saamne bhi dekh sakte hain.
+
+<img src="assets/work-retail-dashboard.png" width="100%" alt="Dukaan ki sales ka dashboard. 1,500 test bill ka store, product aur salesperson ke hisaab se comparison, sales, profit aur margin ke saath. Do store aamne saamne bhi dekh sakte hain.">
+
+Apne data ke liye aisa chahiye? **[Kaam batayein](https://github.com/rahulgxc-bot/rahulgxc-bot/issues/new?template=project-request.yml)**
 
 ## Services
 
@@ -150,30 +182,6 @@ Yeh sahi hai. ₹8,000 + ₹400 = ₹8,400. Doosra dekhiye.
 4. **Export:** Excel summary aur PDF report.
 
 **Ab tak ka test:** 42 synthetic bills par screen, Excel aur PDF ke totals paise tak match hue. Asli client documents par abhi test nahi hua, isliye ise accuracy ka daava mat maaniye. BillSaaf bill nahi banata aur GST compliance certify nahi karta.
-
-## Teen naye sample
-
-Ye mere apne banaye sample hain, kalpanik data par. Ye client ke project nahi hain.
-
-### PDF aur scan bill se ek Excel sheet
-
-12 test bill, jinmein 4 scan hain, ek sheet mein. Jo saaf nahi, missing hai ya dobara aaya hai, us par review ka nishaan lagta hai, andaza nahi lagaya jata. Yahan 12 mein se 7 par nishaan hai.
-
-<img src="assets/work-pdf-to-excel.png" width="100%" alt="PDF aur scan bill se ek Excel sheet. 12 test bill, jinmein 4 scan hain, ek sheet mein. Jo saaf nahi, missing hai ya dobara aaya hai, us par review ka nishaan lagta hai, andaza nahi lagaya jata. Yahan 12 mein se 7 par nishaan hai.">
-
-### Stock register, balance apne aap
-
-Staff list se item aur In ya Out chunta hai. Balance khud badalta hai aur kam stock dikh jata hai. Koi macro nahi.
-
-<img src="assets/work-stock-register.png" width="100%" alt="Stock register, balance apne aap. Staff list se item aur In ya Out chunta hai. Balance khud badalta hai aur kam stock dikh jata hai. Koi macro nahi.">
-
-### Dukaan ki sales ka dashboard
-
-1,500 test bill ka store, product aur salesperson ke hisaab se comparison, sales, profit aur margin ke saath. Do store aamne saamne bhi dekh sakte hain.
-
-<img src="assets/work-retail-dashboard.png" width="100%" alt="Dukaan ki sales ka dashboard. 1,500 test bill ka store, product aur salesperson ke hisaab se comparison, sales, profit aur margin ke saath. Do store aamne saamne bhi dekh sakte hain.">
-
-Apne data ke liye aisa chahiye? **[Kaam batayein](https://github.com/rahulgxc-bot/rahulgxc-bot/issues/new?template=project-request.yml)**
 
 ## Excel files, abhi khol kar dekhein
 

@@ -11,7 +11,39 @@ I'm Rahul, a data analyst and maker in India. I help small businesses, accountan
 
 Write to me in any language.
 
-**[Ask for work](https://github.com/rahulgxc-bot/rahulgxc-bot/issues/new?template=project-request.yml)** · [See all services](#services) · [BillSaaf bill checker](#billsaaf-my-gst-bill-checker) · [Excel files to try](#excel-files-you-can-open-now)
+**[Ask for work](https://github.com/rahulgxc-bot/rahulgxc-bot/issues/new?template=project-request.yml)** · **[Open the live samples](https://rahulgxc-bot.github.io/rahulgxc-bot/)** · [See all services](#services) · [BillSaaf bill checker](#billsaaf-my-gst-bill-checker) · [Excel files to try](#excel-files-you-can-open-now)
+
+## Try my work live
+
+A sales dashboard, a stock register and a GST bill check, working in your browser. Change a filter, add an entry or type a wrong bill. All data is made up.
+
+<a href="https://rahulgxc-bot.github.io/rahulgxc-bot/"><img src="assets/live-demo.png" width="100%" alt="Screenshot of the live sales dashboard sample, with filters, totals and bar charts"></a>
+
+**[Open the live samples](https://rahulgxc-bot.github.io/rahulgxc-bot/)**
+
+## Three recent samples
+
+My own samples, made with fictional data. They are not client projects.
+
+### PDF and scanned bills to one Excel sheet
+
+12 test bills, 4 of them scans, read into one sheet. Unclear, missing or repeated entries are marked for review, not guessed. Here 7 of the 12 are marked.
+
+<img src="assets/work-pdf-to-excel.png" width="100%" alt="PDF and scanned bills to one Excel sheet. 12 test bills, 4 of them scans, read into one sheet. Unclear, missing or repeated entries are marked for review, not guessed. Here 7 of the 12 are marked.">
+
+### Stock register with live balance
+
+Staff choose the item and In or Out from a list. The balance updates and low stock is flagged. No macros.
+
+<img src="assets/work-stock-register.png" width="100%" alt="Stock register with live balance. Staff choose the item and In or Out from a list. The balance updates and low stock is flagged. No macros.">
+
+### Retail sales dashboard
+
+1,500 test bills compared by store, product and salesperson, with sales, profit and margin. Two stores can be compared side by side.
+
+<img src="assets/work-retail-dashboard.png" width="100%" alt="Retail sales dashboard. 1,500 test bills compared by store, product and salesperson, with sales, profit and margin. Two stores can be compared side by side.">
+
+Want one like these for your data? **[Ask for work](https://github.com/rahulgxc-bot/rahulgxc-bot/issues/new?template=project-request.yml)**
 
 ## Services
 
@@ -150,30 +182,6 @@ This one is correct. ₹8,000 + ₹400 = ₹8,400. Try another.
 4. **Export** an Excel summary and a PDF report.
 
 **Tested so far:** on 42 synthetic bills, the totals on screen, in Excel and in the PDF matched to the paisa. It has not been measured on real client documents yet, so this is not an accuracy claim. BillSaaf does not create invoices or certify GST compliance.
-
-## Three recent samples
-
-My own samples, made with fictional data. They are not client projects.
-
-### PDF and scanned bills to one Excel sheet
-
-12 test bills, 4 of them scans, read into one sheet. Unclear, missing or repeated entries are marked for review, not guessed. Here 7 of the 12 are marked.
-
-<img src="assets/work-pdf-to-excel.png" width="100%" alt="PDF and scanned bills to one Excel sheet. 12 test bills, 4 of them scans, read into one sheet. Unclear, missing or repeated entries are marked for review, not guessed. Here 7 of the 12 are marked.">
-
-### Stock register with live balance
-
-Staff choose the item and In or Out from a list. The balance updates and low stock is flagged. No macros.
-
-<img src="assets/work-stock-register.png" width="100%" alt="Stock register with live balance. Staff choose the item and In or Out from a list. The balance updates and low stock is flagged. No macros.">
-
-### Retail sales dashboard
-
-1,500 test bills compared by store, product and salesperson, with sales, profit and margin. Two stores can be compared side by side.
-
-<img src="assets/work-retail-dashboard.png" width="100%" alt="Retail sales dashboard. 1,500 test bills compared by store, product and salesperson, with sales, profit and margin. Two stores can be compared side by side.">
-
-Want one like these for your data? **[Ask for work](https://github.com/rahulgxc-bot/rahulgxc-bot/issues/new?template=project-request.yml)**
 
 ## Excel files you can open now
 
