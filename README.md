@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/all-services-mobile.svg">
-  <img src="assets/all-services.svg" width="100%" alt="Hello, I'm Rahul. Tell me the work. I will make it. Twelve sample cards hang on a string: Excel and reports, WhatsApp and automation, bill checking, plans and 3D homes, websites, wedding invites, resume and LinkedIn, research data, typing and drafts, slides and lessons, logos and posters, shops and QR menus.">
+  <img src="assets/all-services.svg" width="100%" alt="Hello. Tell me the work. I will make it. Twelve sample cards hang on a string: Excel and reports, WhatsApp and automation, bill checking, plans and 3D homes, websites, wedding invites, resume and LinkedIn, research data, typing and drafts, slides and lessons, logos and posters, shops and QR menus.">
 </picture>
 
 **English** · [हिंदी](https://github.com/rahulgxc-bot/rahulgxc-bot/blob/main/README.hi.md) · [Hinglish](https://github.com/rahulgxc-bot/rahulgxc-bot/blob/main/README.hinglish.md)

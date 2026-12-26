@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/all-services-mobile.svg">
-  <img src="assets/all-services.svg" width="100%" alt="Hello, main Rahul. Aap kaam bataiye, main bana dunga. String par das samples: Excel, bill checking, plans aur 3D homes, websites, wedding invites, resume, research data, typing, slides, logos.">
+  <img src="assets/all-services.svg" width="100%" alt="Hello. Aap kaam bataiye, main bana dunga. String par das samples: Excel, bill checking, plans aur 3D homes, websites, wedding invites, resume, research data, typing, slides, logos.">
 </picture>
 
 [English](https://github.com/rahulgxc-bot/rahulgxc-bot/blob/main/README.md) · [हिंदी](https://github.com/rahulgxc-bot/rahulgxc-bot/blob/main/README.hi.md) · **Hinglish**
