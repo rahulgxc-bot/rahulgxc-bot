@@ -7,7 +7,7 @@
 
 # Excel, automation, design and document work, made for you
 
-I'm Rahul, a data analyst and maker in India. I help small businesses, accountants, architects, advocates, students and families turn rough material into finished work: a clean Excel file, a WhatsApp booking sheet, a 3D home, a website, a wedding invite, a resume.
+I'm a data analyst and maker in India. I help small businesses, accountants, architects, advocates, students and families turn rough material into finished work: a clean Excel file, a WhatsApp booking sheet, a 3D home, a website, a wedding invite, a resume.
 
 Write to me in any language.
 

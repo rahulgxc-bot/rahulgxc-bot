@@ -7,7 +7,7 @@
 
 # Excel, design aur documents ka kaam, aapke liye
 
-Main Rahul hoon, India mein data analyst. Chhote business, accountants, architects, advocates, students aur families mujhe bikhra hua material dete hain aur main use taiyar kaam mein badalta hoon: saaf Excel file, 3D ghar, website, wedding invite ya resume.
+Main India mein data analyst hoon. Chhote business, accountants, architects, advocates, students aur families mujhe bikhra hua material dete hain aur main use taiyar kaam mein badalta hoon: saaf Excel file, 3D ghar, website, wedding invite ya resume.
 
 Aap kisi bhi language mein likh sakte hain.
 
