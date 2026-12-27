@@ -3,7 +3,7 @@
   <img src="assets/all-services.svg" width="100%" alt="Hello. Aap kaam bataiye, main bana dunga. String par das samples: Excel, bill checking, plans aur 3D homes, websites, wedding invites, resume, research data, typing, slides, logos.">
 </picture>
 
-[English](https://github.com/rahulgxc-bot/rahulgxc-bot/blob/main/README.md) · [हिंदी](https://github.com/rahulgxc-bot/rahulgxc-bot/blob/main/README.hi.md) · **Hinglish**
+[English](https://github.com/rahulgxc-bot/rahulgxc-bot/blob/main/SERVICES.md) · [हिंदी](https://github.com/rahulgxc-bot/rahulgxc-bot/blob/main/README.hi.md) · **Hinglish**
 
 # Excel, design aur documents ka kaam, aapke liye
 

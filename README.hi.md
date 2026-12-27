@@ -3,7 +3,7 @@
   <img src="assets/all-services-hi.svg" width="100%" alt="नमस्ते। आप काम बताइए, मैं बना दूँगा। डोरी पर बारह नमूने टंगे हैं: Excel और रिपोर्ट, WhatsApp और ऑटोमेशन, बिल की जाँच, नक्शा और 3D घर, वेबसाइट, शादी का कार्ड, रिज़्यूमे और LinkedIn, रिसर्च डेटा, टाइपिंग और मसौदा, स्लाइड और पाठ, लोगो और पोस्टर।">
 </picture>
 
-[English](https://github.com/rahulgxc-bot/rahulgxc-bot/blob/main/README.md) · **हिंदी** · [Hinglish](https://github.com/rahulgxc-bot/rahulgxc-bot/blob/main/README.hinglish.md)
+[English](https://github.com/rahulgxc-bot/rahulgxc-bot/blob/main/SERVICES.md) · **हिंदी** · [Hinglish](https://github.com/rahulgxc-bot/rahulgxc-bot/blob/main/README.hinglish.md)
 
 # Excel, डिज़ाइन और दस्तावेज़ का काम, आपके लिए
 
