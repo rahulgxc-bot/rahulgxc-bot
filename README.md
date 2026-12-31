@@ -56,6 +56,7 @@ Built with JavaScript and no other libraries. [Source code and tests](https://gi
 
 ## Fixes other projects have merged
 
+- **[calamine](https://github.com/tafia/calamine)**, the Rust reader for Excel files: formulas in old `.xls` files that were wrong or missing now read correctly ([#896](https://github.com/tafia/calamine/pull/896), [#897](https://github.com/tafia/calamine/pull/897), [#902](https://github.com/tafia/calamine/pull/902))
 - **[PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet)**, the PHP library for Excel files: old workbooks with many text boxes open again ([#5305](https://github.com/PHPOffice/PhpSpreadsheet/pull/5305))
 - **[ofinTech Desk](https://github.com/OfinTech/ofinTech-Desk)**: reads old `.xls` workbooks, and amounts in lakh and crore ([#202](https://github.com/OfinTech/ofinTech-Desk/pull/202), [#276](https://github.com/OfinTech/ofinTech-Desk/pull/276))
 - **[Oply](https://github.com/oply-dev/oply)**: PDF tables to Excel, and an invoice maker ([#81](https://github.com/oply-dev/oply/pull/81), [#80](https://github.com/oply-dev/oply/pull/80))
@@ -66,7 +67,7 @@ Built with JavaScript and no other libraries. [Source code and tests](https://gi
 
 - **[Simple Invoicing](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software)**: clearer e-way bill messages and labels ([#1923](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1923), [#1925](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1925))
 - **[Reelkit Studio](https://github.com/thedestructorrrr/reelkit-studio)** and **[AuraPPH Triveni](https://github.com/AuraPPH/aurapph-triveni-backend)**: Hindi versions and plain-language docs ([#46](https://github.com/thedestructorrrr/reelkit-studio/pull/46), [#28](https://github.com/AuraPPH/aurapph-triveni-backend/pull/28), [#29](https://github.com/AuraPPH/aurapph-triveni-backend/pull/29))
-- **Waiting for review:** links to other workbooks and shared formulas in [calamine](https://github.com/tafia/calamine), the Rust reader for Excel files ([#896](https://github.com/tafia/calamine/pull/896), [#897](https://github.com/tafia/calamine/pull/897), [#902](https://github.com/tafia/calamine/pull/902)), and lakh and crore formats in [Docling](https://github.com/docling-project/docling) ([#6250](https://github.com/docling-project/docling/pull/6250))
+- **Waiting for review:** lakh and crore formats in [Docling](https://github.com/docling-project/docling) ([#6250](https://github.com/docling-project/docling/pull/6250))
 
 </details>
 
