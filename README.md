@@ -61,6 +61,7 @@ Built with JavaScript and no other libraries. [Source code and tests](https://gi
 - **[ofinTech Desk](https://github.com/OfinTech/ofinTech-Desk)**: reads old `.xls` workbooks, and amounts in lakh and crore ([#202](https://github.com/OfinTech/ofinTech-Desk/pull/202), [#276](https://github.com/OfinTech/ofinTech-Desk/pull/276))
 - **[Oply](https://github.com/oply-dev/oply)**: PDF tables to Excel, and an invoice maker ([#81](https://github.com/oply-dev/oply/pull/81), [#80](https://github.com/oply-dev/oply/pull/80))
 - **[DoxDock](https://github.com/mithun-srinivas/DoxDock)**: Excel to PDF ([#257](https://github.com/mithun-srinivas/DoxDock/pull/257))
+- **[cvMaker](https://github.com/Tibab222/cvMaker)**: a resume template that recolours from one accent value ([#208](https://github.com/Tibab222/cvMaker/pull/208))
 
 <details>
 <summary>More merged work, and fixes waiting for review</summary>
